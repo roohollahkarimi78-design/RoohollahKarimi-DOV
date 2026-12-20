@@ -11,7 +11,7 @@ The computations are based on the EIGEN-6C4 GGM and the GRS80 reference ellipsoi
 The files of "Cnm_EIGEN_6C4_zero_tide.mat" and "Snm_EIGEN_6C4_zero_tide.mat" contain the Cnm and Snm coefficients for the EIGEN-6C4 model in the zero-tide system.
 
 The dataset file, named "Points_phi_lam_h.mat", exists in the "Conventional_Jekeli_Proposed_xi_eta" folder. 
-The format of the dataset files is as follows:
+The format of the dataset file is as follows:
 Column 1: Point number
 Column 2: Geodetic latitude (in degrees)
 Column 3: Geodetic longitude (in degrees)
